@@ -1,0 +1,10 @@
+C:\Users\bajen\Downloads\Projek\AppCalculator\AppCalculator\bin\Debug\AppCalculator.exe.config
+C:\Users\bajen\Downloads\Projek\AppCalculator\AppCalculator\bin\Debug\AppCalculator.exe
+C:\Users\bajen\Downloads\Projek\AppCalculator\AppCalculator\bin\Debug\AppCalculator.pdb
+C:\Users\bajen\Downloads\Projek\AppCalculator\AppCalculator\obj\Debug\AppCalculator.csproj.AssemblyReference.cache
+C:\Users\bajen\Downloads\Projek\AppCalculator\AppCalculator\obj\Debug\AppCalculator.Form1.resources
+C:\Users\bajen\Downloads\Projek\AppCalculator\AppCalculator\obj\Debug\AppCalculator.Properties.Resources.resources
+C:\Users\bajen\Downloads\Projek\AppCalculator\AppCalculator\obj\Debug\AppCalculator.csproj.GenerateResource.cache
+C:\Users\bajen\Downloads\Projek\AppCalculator\AppCalculator\obj\Debug\AppCalculator.csproj.CoreCompileInputs.cache
+C:\Users\bajen\Downloads\Projek\AppCalculator\AppCalculator\obj\Debug\AppCalculator.exe
+C:\Users\bajen\Downloads\Projek\AppCalculator\AppCalculator\obj\Debug\AppCalculator.pdb
